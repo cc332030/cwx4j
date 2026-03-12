@@ -1,0 +1,14 @@
+
+.idea
+*.iml
+
+.gradle
+
+target*
+
+release.properties
+*.releaseBackup
+
+*.versionsBackup
+
+logs*

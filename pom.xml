@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.c332030</groupId>
+    <artifactId>cwx4j</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>c332030</id>
+            <name>c332030</name>
+            <email>c332030@c332030.com</email>
+            <url>https://c332030.com</url>
+        </developer>
+    </developers>
+
+    <scm>
+        <url>https://github.com/cc332030/cwx4j</url>
+        <connection>scm:git:git@github.com:cc332030/cwx4j.git</connection>
+        <tag>HEAD</tag>
+    </scm>
+
+    <properties>
+
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <java.version>8</java.version>
+
+    </properties>
+
+    <modules>
+    </modules>
+
+    <distributionManagement>
+        <snapshotRepository>
+            <id>${env.NEXUS_SNAPSHOT_ID}</id>
+            <url>${env.NEXUS_SNAPSHOT_URL}</url>
+        </snapshotRepository>
+        <repository>
+            <id>${env.NEXUS_RELEASE_ID}</id>
+            <url>${env.NEXUS_RELEASE_URL}</url>
+        </repository>
+    </distributionManagement>
+
+</project>
